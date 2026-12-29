@@ -1,4 +1,4 @@
---Roneyofficial
+--adnanop_3
 local g_vipserver_URLKey = {90, 97, 107, 80, 117, 98, 103, 83, 107, 105, 110, 35, 50, 48, 50, 54, 64, 85, 82, 76}
 local function g_vipserver_DecodeURL(data, key)
     key = key or g_vipserver_URLKey
@@ -1716,8 +1716,8 @@ local function startBaselineHacks()
                 line(48,44,62,44,4.0,color(250,247,255),9)
                 line(62,44,48,61,4.0,color(242,235,255),9)
                 line(47,61,61,61,4.0,color(250,247,255),9)
-                text("Roneyofficial",90,26,220,32,22,white,9,true,false)
-                text("@Roneyofficial",91,58,180,18,12,violet,8,true,false)
+                text("adnanop_3",90,26,220,32,22,white,9,true,false)
+                text("@adnanop_3",91,58,180,18,12,violet,8,true,false)
                 text("PREMIUM",W-166,37,88,20,12,violet,9,true,true)
                 outlined(W-62,30,34,34,9,purpleLine,dark,4,1,1)
                 text("×",W-62,35,34,22,15,soft,9,true,true)
@@ -1939,7 +1939,7 @@ local function startBaselineHacks()
                 add(button,bx+2,by+2,bw-4,bh-4,10,true)
                 if not welcome then
                     line(30,H-72,W-30,H-72,1,lineColor,5)
-                    text("Roneyofficial",28,H-49,94,20,12,soft,8,true,false)
+                    text("adnanop_3",28,H-49,94,20,12,soft,8,true,false)
                     local tx,ty=124,H-39
                     circle(tx+1,ty+1.2,12,color(4,12,32),6,.85)
                     roundBox(tx-11.5,ty-11.5,23,23,11.5,{{104,212,255},{36,166,236},{16,112,198}},6,1,3)
@@ -2796,7 +2796,7 @@ local function startBaselineHacks()
             AimStack[#AimStack+1]=stSlider("StackAimSniperFOV","      FOV Range [60-70]",1,100,"LunarStack_StackAimSniper")
             AimStack[#AimStack+1]=stSlider("StackAimSniperDist","      Distance [100-Max]",1,100,"LunarStack_StackAimSniper",5)
             AimStack[#AimStack+1]=stSlider("StackAimSniperPred","      Movement Prediction (0-100)",0,100,"LunarStack_StackAimSniper")
-            local page={Key="HackMenu",Text="Roneyofficial™ MENU",UIKey="Setting_Page_Privacy",Category={
+            local page={Key="HackMenu",Text="adnanop_3™ MENU",UIKey="Setting_Page_Privacy",Category={
                     {Key="Lunar_AimStack",Text="VIP AIMBOT",Stack=AimStack},
                     {Key="Lunar_ESP_V1",Text="ESP V1",Stack=V1},
                     {Key="Lunar_ESP_V2",Text="ESP V2",Stack=V2},
